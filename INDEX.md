@@ -14,9 +14,10 @@ Example row — replace placeholders with real, working links:
 -->
 
 ## What can be listed
-- Android / desktop demos and tools
-- Model conversions and quantization (ONNX / MNN / llama.cpp / GGUF)
-- Benchmarks, especially on-device latency / RAM / thermal reports
+- Android / desktop demos and tools for ASR, TTS/VITS, LLM, VLM, image/video generation, OCR
+- Model conversions and quantization (ONNX / MNN / llama.cpp / GGUF / QNN / HiAI)
+- Benchmarks, especially on-device latency / RAM / thermal / power reports
+- Device, SoC, GPU and NPU research (Kirin, Snapdragon, MediaTek, etc.)
 - Legally redistributable datasets and manually checked transcripts
 - Documentation, evaluations, and reproductions
 

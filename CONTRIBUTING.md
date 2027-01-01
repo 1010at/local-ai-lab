@@ -31,6 +31,16 @@ Thanks for helping! This repository is a navigation index and template set. **Yo
 4. 링크가 실제로 열리는지 확인하고 라이선스, 원 출처, 기기, 실기기 테스트 여부, 알려진 문제를 적어 주세요.
 5. 재배포 허가가 없는 캐릭터 모델, 음성 클론, 애니메이션·게임 원본 음성·자막을 올리지 마세요. 토큰, 계정 정보, 일련번호 등 민감한 정보도 제거해 주세요.
 
+## Areas / 覆盖方向
+
+- **Voice:** ASR, TTS/VITS, wake word
+- **LLM / VLM / vision:** local inference, multimodal prototypes, quantization
+- **Image / video generation:** diffusion or other models, with honest pass/fail results
+- **OCR:** local text recognition, document / scene understanding
+- **Devices & accelerators:** Kirin / Snapdragon / MediaTek / other SoCs, NPU / GPU / CPU benchmarks
+
+Only claim results you measured. Mark untested features as “not tested” and include conditions for every benchmark.
+
 ## Checklist for a Pull Request
 - [ ] I added or updated only my own row in `INDEX.md`.
 - [ ] The GitHub Release and optional Hugging Face links work.

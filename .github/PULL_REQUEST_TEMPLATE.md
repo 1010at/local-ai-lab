@@ -1,7 +1,7 @@
 ## What I added
 - [ ] One new row in `INDEX.md` (my own project only)
 - Project name:
-- Type: Android demo / ASR / TTS / VITS / benchmark / dataset / docs
+- Area: ASR / TTS / VITS / LLM / VLM / image / video / OCR / device-NPU-GPU / benchmark / dataset / docs
 - GitHub Release link:
 - Hugging Face link (optional):
 
