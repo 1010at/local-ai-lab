@@ -8,7 +8,7 @@
 > Community index only. We do not host raw anime/game audio, subtitles, or unlicensed model weights.  
 > 仅做公开导航，不托管原始番剧/游戏音频、字幕或未授权模型权重。
 
-**Quick links:** [Community INDEX](INDEX.md) · [Research notes](RESEARCH.md) · [Voice track (ASR/TTS/VITS)](VOICE.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
+**Quick links:** [Community INDEX](INDEX.md) · [Research notes](RESEARCH.md) · [Hardware & compute map](HARDWARE.md) · [Voice track (ASR/TTS/VITS)](VOICE.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
 
 ## 中文
 
@@ -23,6 +23,7 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 - **图像生成**：目前没有成功产出图片；MNN Diffusion 0.8.3 在 Android 上加载崩溃，LocalDream 测试未完成。
 - **OCR、视频生成**：尚未实测，是开放招募方向。
 - **视觉原型**：Qwen3.5 视觉 12 层原型仍有数值超差，未收口。
+- **PC、信创与更多平台**：NVIDIA、AMD、Intel、摩尔线程、国产信创、MediaTek、Apple（Core ML/MLX/Metal）以及 NPU/边缘加速器的软件栈地图见 [HARDWARE.md](HARDWARE.md)；这些平台目前均为待外部实测/贡献，不代表已验证。
 
 ### 设备
 - 小米 Mi 5C（Android 7.1，约 2.8GB RAM，CPU）
@@ -63,6 +64,7 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 - **Image generation:** no verified image generated yet; MNN Diffusion 0.8.3 crashed while loading on Android, and the LocalDream test was not completed.
 - **OCR and video generation:** not yet tested; open for contributors.
 - **Vision prototype:** a 12-layer Qwen3.5 vision prototype still had numerical tolerance failures; not finalized.
+- **PC, domestic compute, and more platforms:** see [HARDWARE.md](HARDWARE.md) for a software-stack map of NVIDIA, AMD, Intel, Moore Threads, Chinese domestic compute, MediaTek, Apple (Core ML/MLX/Metal), and NPU/edge accelerators. None of these platforms has been measured here; contributions welcome.
 
 ### Devices
 - Xiaomi Mi 5C (Android 7.1, ~2.8 GB RAM, CPU)
@@ -103,6 +105,7 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 - **画像生成**：検証済みの生成画像はまだありません。MNN Diffusion 0.8.3 は Android で読み込み時にクラッシュし、LocalDream のテストも完了していません。
 - **OCR・動画生成**：未検証で、協力者を募集しています。
 - **視覚プロトタイプ**：Qwen3.5 視覚 12 層プロトタイプは数値誤差が許容範囲を超えており、未完成です。
+- **PC・中国国産・その他のプラットフォーム**：NVIDIA、AMD、Intel、Moore Threads、中国国産、MediaTek、Apple のソフトウェアスタックは [HARDWARE.md](HARDWARE.md) を参照してください。これらは外部の実測・貢献待ちで、当プロジェクトでは未検証です。
 
 ### 端末
 - Xiaomi Mi 5C（Android 7.1、RAM 約 2.8GB、CPU）
@@ -143,6 +146,7 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 - **이미지 생성:** 검증된 생성 이미지는 아직 없습니다. MNN Diffusion 0.8.3은 Android 로딩 중 충돌했고 LocalDream 테스트는 완료되지 않았습니다.
 - **OCR·동영상 생성:** 아직 테스트하지 않았으며 기여자를 모집합니다.
 - **비전 프로토타입:** Qwen3.5 비전 12레이어 프로토타입은 수치 허용 오차를 초과해 완성되지 않았습니다.
+- **PC·중국 국산·기타 플랫폼:** NVIDIA, AMD, Intel, Moore Threads, 중국 국산 컴퓨팅, MediaTek, Apple의 소프트웨어 스택은 [HARDWARE.md](HARDWARE.md)를 참고하세요. 이 플랫폼들은 외부 실측과 기여가 필요하며 현재 검증되지 않았습니다.
 
 ### 기기
 - Xiaomi Mi 5C(Android 7.1, RAM 약 2.8GB, CPU)

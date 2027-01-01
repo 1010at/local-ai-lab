@@ -1,6 +1,6 @@
 # Device & capability research notes
 
-Public-safe summaries of experiments on our Android devices and x86 test hosts. **Status labels:** Verified (tested and recorded) · Prototype (works only in a research harness) · Not verified / Not yet tested.  
+Public-safe summaries of experiments on our Android devices and x86 test hosts. For wider PC, domestic/信创, MediaTek and Apple platform maps (not measured here), see [HARDWARE.md](HARDWARE.md). **Status labels:** Verified (tested and recorded) · Prototype (works only in a research harness) · Not verified / Not yet tested.  
 本文件是公开可读的研究摘要；**验证 / 原型 / 未验证** 严格区分，未测能力不写成已支持。
 
 ## 设备 / Devices

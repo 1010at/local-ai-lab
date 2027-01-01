@@ -17,7 +17,7 @@ Example row — replace placeholders with real, working links:
 - Android / desktop demos and tools for ASR, TTS/VITS, LLM, VLM, image/video generation, OCR
 - Model conversions and quantization (ONNX / MNN / llama.cpp / GGUF / QNN / HiAI)
 - Benchmarks, especially on-device latency / RAM / thermal / power reports
-- Device, SoC, GPU and NPU research (Kirin, Snapdragon, MediaTek, etc.)
+- Device, SoC, GPU and NPU research: Kirin, Snapdragon, MediaTek, Apple, NVIDIA, AMD, Intel, Moore Threads, 信创/domestic compute (Ascend, Hygon, Cambricon, MetaX, etc.)
 - Legally redistributable datasets and manually checked transcripts
 - Documentation, evaluations, and reproductions
 
