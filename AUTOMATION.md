@@ -41,3 +41,12 @@ GH_TOKEN=... python scripts/update_index.py
 
 ## English quick guide
 Publish a Release in **your own repo**, add `.local-ai-lab.json` (see example) in the default branch root, and add the topic `local-ai-lab`. No PR, Issue, or write access is required. A scheduled GitHub Action searches that topic, validates the manifest and latest stable Release, then regenerates the table in `INDEX.md` using the repository's built-in `GITHUB_TOKEN`. No personal token is stored. This is automated discovery, not human endorsement; invalid or missing manifests are skipped, links are restricted to GitHub/Hugging Face https URLs, and external code is never executed. To enable it once, allow workflow write permissions and push the workflow; afterwards no repeated authorization is needed.
+## Gitee release mirror / Gitee 发行版同步
+
+- Gitee 镜像仓库：<https://gitee.com/aqoursliellas/local-ai-lab>
+- Gitee 发行版：<https://gitee.com/aqoursliellas/local-ai-lab/releases>
+- GitHub Actions 工作流 `.github/workflows/sync-gitee-release.yml`：在 GitHub Release 发布（`release: published`）时，自动在 Gitee 创建同 tag 的发行版并上传 GitHub Release 附件；也可手动触发并指定 tag。
+- 同步脚本：`scripts/sync_gitee_release.py`。它是幂等的：已有 Gitee 发行版会复用，已上传的同名附件会跳过。
+- 配置：GitHub 仓库 Secret `GITEE_TOKEN`（只保存在 Actions Secrets 中，不放仓库/文档）；owner 与 repo 写在 workflow 的 env 中。Gitee 令牌需要 `projects` 权限。
+- 令牌轮换：在 Gitee 重新生成令牌后，更新 GitHub 仓库的 `GITEE_TOKEN` Secret 即可；不要写入任何提交或日志。
+- 仅同步 Release 的发行版信息和附件，不同步 GitHub Issues/Discussions；文档/代码同步由 Gitee 的仓库镜像负责。

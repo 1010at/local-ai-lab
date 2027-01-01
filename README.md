@@ -10,6 +10,8 @@
 
 **Quick links:** [Community INDEX](INDEX.md) · [Research notes](RESEARCH.md) · [Hardware & compute map](HARDWARE.md) · [Voice track (ASR/TTS/VITS)](VOICE.md) · [Automated index](AUTOMATION.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
 
+**Gitee mirror / 国内镜像:** [Repo](https://gitee.com/aqoursliellas/local-ai-lab) · [Releases / 发行版下载](https://gitee.com/aqoursliellas/local-ai-lab/releases)
+
 ## 中文
 
 ### 这是什么
@@ -50,7 +52,7 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 - 原创文档与模板采用 MIT 许可证；第三方模型、数据和代码遵循各自许可证。
 - 本项目的说明、模板和调查资料由 **DeepSeek** 协助撰写与整理。
 
-最新发布见 [Releases](https://github.com/1010at/local-ai-lab/releases)。
+最新发布见 [GitHub Releases](https://github.com/1010at/local-ai-lab/releases)；国内也可从 [Gitee 发行版](https://gitee.com/aqoursliellas/local-ai-lab/releases) 下载（附件由 GitHub Actions 自动同步）。
 
 ## English
 
@@ -91,7 +93,7 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 - Original docs and templates are MIT-licensed; third-party models, data, and code keep their own licenses.
 - Explanatory texts, templates, and research notes were prepared with assistance from **DeepSeek**.
 
-Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
+Latest release: [GitHub Releases](https://github.com/1010at/local-ai-lab/releases) · [Gitee Releases](https://gitee.com/aqoursliellas/local-ai-lab/releases). Release assets are synced automatically from GitHub.
 
 ## 日本語
 
@@ -132,7 +134,7 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 - 当リポジトリの独自文書・テンプレートは MIT ライセンスです。第三者のモデル・データ・コードは各ライセンスに従います。
 - 説明文、テンプレート、調査資料は **DeepSeek** の支援を受けて作成・整理しました。
 
-最新リリース：[Releases](https://github.com/1010at/local-ai-lab/releases)
+最新リリース：[GitHub Releases](https://github.com/1010at/local-ai-lab/releases) · [Gitee Releases](https://gitee.com/aqoursliellas/local-ai-lab/releases)（添付ファイルは GitHub Actions から自動同期）
 
 ## 한국어
 
@@ -173,4 +175,4 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 - 이 저장소의 자체 문서와 템플릿은 MIT 라이선스입니다. 제3자 모델·데이터·코드는 각자의 라이선스를 따릅니다.
 - 설명문, 템플릿, 조사 자료는 **DeepSeek**의 도움을 받아 작성·정리했습니다.
 
-최신 릴리스: [Releases](https://github.com/1010at/local-ai-lab/releases)
+최신 릴리스: [GitHub Releases](https://github.com/1010at/local-ai-lab/releases) · [Gitee Releases](https://gitee.com/aqoursliellas/local-ai-lab/releases) (첨부 파일은 GitHub Actions에서 자동 동기화)
