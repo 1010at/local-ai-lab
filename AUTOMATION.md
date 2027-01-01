@@ -50,3 +50,11 @@ Publish a Release in **your own repo**, add `.local-ai-lab.json` (see example) i
 - 配置：GitHub 仓库 Secret `GITEE_TOKEN`（只保存在 Actions Secrets 中，不放仓库/文档）；owner 与 repo 写在 workflow 的 env 中。Gitee 令牌需要 `projects` 权限。
 - 令牌轮换：在 Gitee 重新生成令牌后，更新 GitHub 仓库的 `GITEE_TOKEN` Secret 即可；不要写入任何提交或日志。
 - 仅同步 Release 的发行版信息和附件，不同步 GitHub Issues/Discussions；文档/代码同步由 Gitee 的仓库镜像负责。
+
+
+## Gitee 代码镜像自动同步 / Code mirror
+- 工作流 `.github/workflows/sync-gitee-code.yml` 会在 GitHub `main` 每次更新后，把代码、文档和 tags 推送到 Gitee 仓库。
+- 同样使用 GitHub Actions 的加密 Secret `GITEE_TOKEN`，不需要 Gitee 后台拉取设置，也不需要个人每次授权。
+- Gitee 仓库地址：<https://gitee.com/aqoursliellas/local-ai-lab>。
+- 若 Gitee 令牌失效，更新 GitHub Secret 即可。不要在日志、Issue 或文档里粘贴令牌。
+

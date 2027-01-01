@@ -1,0 +1,27 @@
+name: Sync GitHub main to Gitee mirror
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitee-code-sync
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Push main and tags to Gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          BASIC=$(printf '%s' "aqoursliellas:${GITEE_TOKEN}" | base64 -w0)
+          git -c "http.extraHeader=Authorization: Basic ${BASIC}" push https://gitee.com/aqoursliellas/local-ai-lab.git HEAD:main --tags
