@@ -8,7 +8,7 @@
 > Community index only. We do not host raw anime/game audio, subtitles, or unlicensed model weights.  
 > 仅做公开导航，不托管原始番剧/游戏音频、字幕或未授权模型权重。
 
-**Quick links:** [Community INDEX](INDEX.md) · [Research notes](RESEARCH.md) · [Hardware & compute map](HARDWARE.md) · [Voice track (ASR/TTS/VITS)](VOICE.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
+**Quick links:** [Community INDEX](INDEX.md) · [Research notes](RESEARCH.md) · [Hardware & compute map](HARDWARE.md) · [Voice track (ASR/TTS/VITS)](VOICE.md) · [Automated index](AUTOMATION.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE)
 
 ## 中文
 

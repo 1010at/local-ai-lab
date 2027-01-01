@@ -1,0 +1,9 @@
+{
+  "name": "my-project",
+  "type": "ASR / Android demo",
+  "devices": "Xiaomi MIX Flip; Japanese",
+  "hf": "https://huggingface.co/you/model",
+  "license": "MIT; upstream: https://github.com/upstream/repo",
+  "tested": "Yes — MIX Flip, Android 17, 2027-01-01",
+  "issues": "Not tested on other devices yet"
+}

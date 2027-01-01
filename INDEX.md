@@ -1,17 +1,14 @@
 # Community Index / 社区共建索引
 
-Open a Pull Request that adds **one row** to the table below. Do not edit or remove other contributors' rows. Links should point to your own GitHub Release and/or Hugging Face page.  
-欢迎通过 Pull Request 在表格中新增一行，不要修改或删除别人的行。链接应指向你自己的 GitHub Release 和/或 Hugging Face 页面。  
-下の表に 1 行を追加する Pull Request を送ってください。他の人の行は変更しないでください。  
-아래 표에 한 줄을 추가하는 Pull Request를 보내 주세요. 다른 기여자의 행은 수정하지 마세요.
+> 本表由 GitHub Actions **自动维护**。贡献者无需 PR、Issue 或写权限：在自己的仓库发布 Release，添加 `.local-ai-lab.json` 清单并把仓库 topic 设为 `local-ai-lab`。说明见 [AUTOMATION.md](AUTOMATION.md)。
+> This table is maintained automatically by GitHub Actions. Publish a Release in your own repo, add `.local-ai-lab.json`, and set the repo topic to `local-ai-lab`. No PR, Issue, or write access required. See [AUTOMATION.md](AUTOMATION.md).
 
+<!-- AUTO-INDEX:START -->
 | Name | Type | Devices / Language | GitHub Release | Hugging Face (optional) | License / upstream source | Device-tested? | Known issues |
 |---|---|---|---|---|---|---|---|
+<!-- AUTO-INDEX:END -->
 
-<!--
-Example row — replace placeholders with real, working links:
-| your-project | Android demo / ASR / TTS / VITS / benchmark / dataset | e.g. MIX Flip, Japanese | https://github.com/you/repo/releases/tag/v0.1.0 | https://huggingface.co/you/model (optional) | MIT; upstream: [model name](url), revision/hash | No / Yes (device, OS, date) | brief note |
--->
+<!-- Example manifest (not used by automation): see .local-ai-lab.example.json -->
 
 ## What can be listed
 - Android / desktop demos and tools for ASR, TTS/VITS, LLM, VLM, image/video generation, OCR
@@ -22,7 +19,8 @@ Example row — replace placeholders with real, working links:
 - Documentation, evaluations, and reproductions
 
 ## Acceptance gate
-- A working Release or Hugging Face link is provided; no placeholder URLs.
+- A working Release is provided; no placeholder URLs; Hugging Face link (if any) must be https://huggingface.co/...
 - License and upstream source are stated. Do not submit unlicensed character weights, voice clones, raw anime/game recordings, or subtitles.
 - A device-tested claim includes device, OS/build, date, and test conditions. If not tested, say so.
 - No credentials, tokens, serial numbers, private logs, or personal information.
+- The automation validates structure and links, not the truth of claims. Maintainers may exclude invalid or abusive entries.
