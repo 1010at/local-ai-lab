@@ -40,7 +40,7 @@ def valid_https_url(url, allowed_hosts=None):
 
 def get_manifest(full_name):
     try:
-        raw = request('/repos/{}/contents/.local-ai-lab.json'.format(full_name), accept='application/vnd.github.raw')
+        raw = request('/repos/{}/contents/.local-ai-lab.json'.format(full_name), accept='application/vnd.github.raw+json')
     except urllib.error.HTTPError as exc:
         if exc.code == 404:
             return None

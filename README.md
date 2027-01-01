@@ -41,8 +41,8 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 ### 如何参与：各自发 Release，Hugging Face 可选
 1. 在**你自己的 GitHub 仓库**发布 Release，无需申请我们的仓库写权限。
 2. 有模型权重、数据集或在线试玩时可选使用 Hugging Face；只使用已有模型就直接链接原模型页。
-3. Fork 本仓库，在 [INDEX.md](INDEX.md) 新增一行并提交 Pull Request；你不需要在这里读 Issues。
-4. 写清适用范围（ASR/TTS/LLM/VLM/图像/视频/OCR/设备研究）、设备、GitHub Release、Hugging Face（可选）、许可证、是否真机测试、已知问题。
+3. 在仓库默认分支放 `.local-ai-lab.json`（模板见 [示例](.local-ai-lab.example.json)），并给仓库添加 topic `local-ai-lab`；GitHub Actions 会自动更新 [INDEX.md](INDEX.md)，无需 PR、Issue 或写权限（见 [AUTOMATION.md](AUTOMATION.md)）。
+4. 清单写清名称、类型、设备、许可证、是否真机测试、已知问题；Hugging Face 链接可选。也可选择提交 PR 手工补充。
 
 ### 边界与署名
 - 不发布未授权角色权重、音色克隆、番剧/游戏原始录音或字幕；不把第三方基准说成自己的实测。
@@ -82,8 +82,8 @@ ASR（语音识别）、TTS/VITS（语音合成）、LLM / VLM（大模型与多
 ### How to contribute: your own Release, Hugging Face optional
 1. Publish a Release in **your own GitHub repository**; no write access to this repo is needed.
 2. Use Hugging Face for weights, datasets, or demos when appropriate; link to existing upstream models instead of re-uploading them.
-3. Fork this repo, add one row to [INDEX.md](INDEX.md), and open a Pull Request. You do not need to read Issues here.
-4. State the area (ASR/TTS/LLM/VLM/image/video/OCR/device research), devices, GitHub Release, Hugging Face (optional), license/source, device-tested status, and known issues.
+3. Add `.local-ai-lab.json` to your default branch (template: [example](.local-ai-lab.example.json)) and set your repo topic to `local-ai-lab`. GitHub Actions will update [INDEX.md](INDEX.md) automatically — no PR, Issue, or write access required (see [AUTOMATION.md](AUTOMATION.md)).
+4. Include name, type, devices, license, device-tested status, and known issues; Hugging Face link is optional. Manual PRs are still welcome.
 
 ### Boundaries and credit
 - Do not post unlicensed character weights, voice clones, raw anime/game recordings, or subtitles. Do not present someone else's benchmark as your own measurement.
@@ -123,8 +123,8 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 ### 参加方法：各自の Release、Hugging Face は任意
 1. **ご自身の GitHub リポジトリ**で Release を公開してください。当リポジトリの書き込み権限は不要です。
 2. 重み・データセット・デモには必要に応じて Hugging Face を使えます。既存モデルは再アップロードせず元ページへリンクしてください。
-3. 当リポジトリを Fork し、[INDEX.md](INDEX.md) に 1 行追加して Pull Request を送ってください。ここで Issues を読む必要はありません。
-4. 分野（ASR/TTS/LLM/VLM/画像/動画/OCR/端末研究）、端末、GitHub Release、Hugging Face（任意）、ライセンス/出典、実機検証の有無、既知の問題を記載してください。
+3. リポジトリのデフォルトブランチに `.local-ai-lab.json` を置き（[サンプル](.local-ai-lab.example.json)）、リポジトリの topic を `local-ai-lab` に設定してください。GitHub Actions が [INDEX.md](INDEX.md) を自動更新します。PR・Issue・書き込み権限は不要です（[AUTOMATION.md](AUTOMATION.md)）。
+4. 名前、種類、端末、ライセンス、実機検証の有無、既知の問題を記載してください。Hugging Face リンクは任意です。手動 PR も歓迎します。
 
 ### ルールとクレジット
 - 再配布許諾のないキャラクターモデル、ボイスクローン、アニメ・ゲームの元音声・字幕を投稿しないでください。他人のベンチマークを自分の実測として載せないでください。
@@ -164,8 +164,8 @@ Latest release: [Releases](https://github.com/1010at/local-ai-lab/releases).
 ### 참여 방법: 각자 Release, Hugging Face는 선택
 1. **자신의 GitHub 저장소**에 Release를 공개해 주세요. 이 저장소의 쓰기 권한은 필요 없습니다.
 2. 가중치·데이터셋·데모에는 필요할 때 Hugging Face를 사용할 수 있습니다. 기존 모델은 다시 올리지 말고 원래 페이지로 연결해 주세요.
-3. 이 저장소를 Fork하고 [INDEX.md](INDEX.md)에 한 줄을 추가해 Pull Request를 보내 주세요. 여기서 Issues를 읽을 필요는 없습니다.
-4. 분야(ASR/TTS/LLM/VLM/이미지/동영상/OCR/기기 연구), 기기, GitHub Release, Hugging Face(선택), 라이선스/출처, 실기기 테스트 여부, 알려진 문제를 적어 주세요.
+3. 저장소 기본 브랜치에 `.local-ai-lab.json`을 추가하고(예시: [example](.local-ai-lab.example.json)) 저장소 topic을 `local-ai-lab`으로 설정하세요. GitHub Actions가 [INDEX.md](INDEX.md)를 자동으로 갱신합니다. PR·Issue·쓰기 권한은 필요 없습니다([AUTOMATION.md](AUTOMATION.md)).
+4. 이름, 유형, 기기, 라이선스, 실기기 테스트 여부, 알려진 문제를 적어 주세요. Hugging Face 링크는 선택입니다. 수동 PR도 환영합니다.
 
 ### 경계와 크레딧
 - 재배포 허가가 없는 캐릭터 모델, 음성 클론, 애니메이션·게임 원본 음성·자막을 올리지 마세요. 다른 사람의 벤치마크를 자신의 실측으로 제시하지 마세요.
